@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Quicksand:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <h1>Tic Tac Toe</h1>
+
+    <div class="setup">
+      <label class="field">
+        <span>Player 1 (X)</span>
+        <input id="name-x" type="text" placeholder="Player 1" maxlength="14" />
+      </label>
+      <label class="field">
+        <span>Player 2 (O)</span>
+        <input id="name-o" type="text" placeholder="Player 2" maxlength="14" />
+      </label>
+    </div>
+
+    <button id="start-btn" class="main-btn" type="button">Start game</button>
+
+    <p id="message" class="message" aria-live="polite"></p>
+
+    <div id="board" class="board" aria-label="Game board"></div>
+  </main>
+</body>
+</html>
